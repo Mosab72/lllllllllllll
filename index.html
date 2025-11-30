@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام تحليل العقود الأكاديمية - 445 عقد</title>
+    <link rel="stylesheet" href="contracts_styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1>نظام تحليل العقود الأكاديمية</h1>
+            <div class="header-stats">
+                <div class="stat-box">
+                    <span class="stat-number">445</span>
+                    <span class="stat-label">إجمالي العقود</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">48</span>
+                    <span class="stat-label">جامعة/كلية</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">إدارات مختصة</span>
+                </div>
+            </div>
+        </header>
+
+        <nav class="main-tabs">
+            <button class="tab-btn active" onclick="showTab('contracts')">📋 حالة العقود</button>
+            <button class="tab-btn" onclick="showTab('universities')">🏛️ الجامعات</button>
+            <button class="tab-btn" onclick="showTab('majors')">📚 التخصصات</button>
+            <button class="tab-btn" onclick="showTab('dates')">📅 التواريخ</button>
+            <button class="tab-btn" onclick="showTab('departments')">🏢 الإدارات</button>
+            <button class="tab-btn" onclick="showTab('all-contracts')">📑 جميع العقود</button>
+        </nav>
+
+        <!-- تبويب حالة العقود -->
+        <div id="contracts" class="tab-content active">
+            <h2>📊 تحليل حالة العقود</h2>
+            
+            <div class="section-card">
+                <h3>🔴 عقود منتهية أو قريبة من الانتهاء (قبل نهاية 2024)</h3>
+                <div class="expired-contracts">
+                    <p class="count-badge">عدد العقود: 3</p>
+                    <div class="contract-list">
+                        <div class="contract-item expired">
+                            <strong>إنتاج النبات ووقايته</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 02/27/24 | بكالوريوس | إدارة التخصصات العلمية
+                        </div>
+                        <div class="contract-item expired">
+                            <strong>إنتاج الحيوان وتربيته</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 02/27/24 | بكالوريوس | إدارة التخصصات العلمية
+                        </div>
+                        <div class="contract-item expired">
+                            <strong>الأحياء البحرية</strong> - جامعة الملك عبد العزيز<br>
+                            تاريخ الانتهاء: 04/13/23 | ماجستير | إدارة التخصصات العلمية
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>🟠 عقود تنتهي في النصف الأول من 2025 (يناير - يونيو)</h3>
+                <div class="contracts-grid">
+                    <p class="count-badge">عدد العقود: 18</p>
+                    <div class="contract-list">
+                        <div class="contract-item warning">
+                            <strong>الاقتصاد</strong> - الجامعة الإسلامية<br>
+                            تاريخ الانتهاء: 03/06/25 | ماجستير | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>الإعلام والاتصال</strong> - الجامعة الإسلامية<br>
+                            تاريخ الانتهاء: 03/06/25 | ماجستير | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>أصول التربية الإسلامية</strong> - الجامعة الإسلامية<br>
+                            تاريخ الانتهاء: 03/06/25 | ماجستير | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>تقنية المعلومات</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>علوم الحاسبات</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>نظم المعلومات</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>أمراض التخاطب والبلع</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>إدارة المكاتب</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | دبلوم | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>التسويق</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | دبلوم | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>المحاسبة</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | دبلوم | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>علم المعلومات</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>تصميم الأزياء والنسيج</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | ماجستير | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>علوم الرياضة والنشاط البدني</strong> - جامعة الأميرة نورة بنت عبد الرحمن<br>
+                            تاريخ الانتهاء: 03/06/25 | بكالوريوس | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>علوم المختبرات</strong> - جامعة الأمير سطام بن عبد العزيز<br>
+                            تاريخ الانتهاء: 03/09/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>العلاج الطبيعي</strong> - جامعة الأمير سطام بن عبد العزيز<br>
+                            تاريخ الانتهاء: 03/09/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>علوم التمريض</strong> - جامعة الأمير سطام بن عبد العزيز<br>
+                            تاريخ الانتهاء: 03/09/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>الأشعة والتصوير الطبي</strong> - جامعة الأمير سطام بن عبد العزيز<br>
+                            تاريخ الانتهاء: 03/09/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item warning">
+                            <strong>تقنية الأجهزة الطبية</strong> - جامعة الأمير سطام بن عبد العزيز<br>
+                            تاريخ الانتهاء: 03/09/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>🟡 عقود تنتهي في النصف الثاني من 2025 (يوليو - ديسمبر)</h3>
+                <div class="contracts-grid">
+                    <p class="count-badge">عدد العقود: 67</p>
+                    <div class="contract-list">
+                        <div class="contract-item caution">
+                            <strong>العقيدة والمذاهب المعاصرة</strong> - جامعة الإمام محمد بن سعود الإسلامية<br>
+                            تاريخ الانتهاء: 06/04/25 | دكتوراه | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>العقيدة والمذاهب المعاصرة</strong> - جامعة الإمام محمد بن سعود الإسلامية<br>
+                            تاريخ الانتهاء: 06/04/25 | ماجستير | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>إدارة الأعمال</strong> - جامعة الفيصل<br>
+                            تاريخ الانتهاء: 06/03/25 | ماجستير | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>هندسة الحاسب</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>تقنية المعلومات</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>علوم الحاسب</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>الأمن السيبراني</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | ماجستير | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>تقنية المعلومات</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | ماجستير | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>علوم الحاسب</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | ماجستير | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>الصحة العامة</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>دكتور بصريات</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>دكتور صيدلة</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الصحية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>الشريعة</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>القراءات</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>أصول الفقه</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | دكتوراه | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>السنة وعلومها</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | دكتوراه | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>العقيدة والمذاهب المعاصرة</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | دكتوراه | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>الأنظمة</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | ماجستير | إدارة العلوم الإسلامية والعربية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>تصميم الأزياء</strong> - جامعة القصيم<br>
+                            تاريخ الانتهاء: 10/08/25 | بكالوريوس | إدارة العلوم الإنسانية والتربوية
+                        </div>
+                        <div class="contract-item caution">
+                            <strong>الهندسة المعمارية</strong> - جامعة الأعمال والتكنولوجيا<br>
+                            تاريخ الانتهاء: 02/08/26 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <!-- باقي العقود... -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>🟢 عقود تنتهي في 2026 وما بعد</h3>
+                <div class="contracts-grid">
+                    <p class="count-badge">عدد العقود: 357</p>
+                    <p class="info-text">معظم العقود لديها وقت كافٍ قبل الانتهاء (سنة أو أكثر)</p>
+                    <div class="contract-list">
+                        <!-- سيتم عرض جميع العقود الممتدة لـ 2026 -->
+                        <div class="contract-item safe">
+                            <strong>العلوم في إدارة هندسة التشييد</strong> - جامعة الإمام عبد الرحمن بن فيصل<br>
+                            تاريخ الانتهاء: 01/31/26 | ماجستير | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item safe">
+                            <strong>التصميم الصناعي</strong> - جامعة الإمام عبد الرحمن بن فيصل<br>
+                            تاريخ الانتهاء: 01/31/26 | بكالوريوس | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <div class="contract-item safe">
+                            <strong>العلوم في الإدارة الهندسية</strong> - جامعة الإمام عبد الرحمن بن فيصل<br>
+                            تاريخ الانتهاء: 01/31/26 | ماجستير | إدارة العلوم الهندسية وعلوم الحاسب
+                        </div>
+                        <!-- المزيد من العقود... -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- تبويب الجامعات -->
+        <div id="universities" class="tab-content">
+            <h2>🏛️ تفاصيل الجامعات والكليات</h2>
+            
+            <div class="filter-section">
+                <input type="text" id="universitySearch" placeholder="🔍 ابحث عن جامعة..." onkeyup="filterUniversities()">
+                <select id="universitySort" onchange="sortUniversities()">
+                    <option value="contracts-desc">الأكثر عقوداً</option>
+                    <option value="contracts-asc">الأقل عقوداً</option>
+                    <option value="name">الترتيب الأبجدي</option>
+                </select>
+            </div>
+
+            <div class="universities-grid" id="universitiesList">
+                <!-- جامعة الإمام عبد الرحمن بن فيصل -->
+                <div class="university-card" data-contracts="38">
+                    <div class="university-header">
+                        <h3>جامعة الإمام عبد الرحمن بن فيصل</h3>
+                        <span class="contracts-badge">38 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>16</strong> بكالوريوس<br>
+                                <strong>22</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📊</span>
+                            <div>
+                                <strong>5%</strong> اللقاء التعريفي<br>
+                                <strong>30%</strong> دراسة الوثائق<br>
+                                <strong>40%</strong> زيارة التحقق
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('imam-abdulrahman')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الملك عبد العزيز -->
+                <div class="university-card" data-contracts="154">
+                    <div class="university-header">
+                        <h3>جامعة الملك عبد العزيز</h3>
+                        <span class="contracts-badge">154 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>31</strong> بكالوريوس<br>
+                                <strong>106</strong> ماجستير<br>
+                                <strong>16</strong> دكتوراه<br>
+                                <strong>1</strong> ماجستير تنفيذي
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏢</span>
+                            <div>
+                                جميع الإدارات المختصة<br>
+                                (5 إدارات)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('kau')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الملك سعود -->
+                <div class="university-card" data-contracts="43">
+                    <div class="university-header">
+                        <h3>جامعة الملك سعود</h3>
+                        <span class="contracts-badge">43 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>5</strong> بكالوريوس<br>
+                                <strong>29</strong> ماجستير<br>
+                                <strong>9</strong> دكتوراه
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📅</span>
+                            <div>
+                                تنتهي العقود في:<br>
+                                2025-2026
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ksu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الملك فيصل -->
+                <div class="university-card" data-contracts="29">
+                    <div class="university-header">
+                        <h3>جامعة الملك فيصل</h3>
+                        <span class="contracts-badge">29 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>8</strong> بكالوريوس<br>
+                                <strong>21</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">✅</span>
+                            <div>
+                                معظم العقود في مراحل متقدمة<br>
+                                (30%-40% زيارة التحقق)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('kfu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة القصيم -->
+                <div class="university-card" data-contracts="24">
+                    <div class="university-header">
+                        <h3>جامعة القصيم</h3>
+                        <span class="contracts-badge">24 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>8</strong> بكالوريوس<br>
+                                <strong>13</strong> ماجستير<br>
+                                <strong>3</strong> دكتوراه
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">⚠️</span>
+                            <div>
+                                عقدان منتهيان في 2024<br>
+                                يحتاج متابعة
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('qassim')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة طيبة -->
+                <div class="university-card" data-contracts="44">
+                    <div class="university-header">
+                        <h3>جامعة طيبة</h3>
+                        <span class="contracts-badge">44 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>28</strong> بكالوريوس<br>
+                                <strong>16</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📊</span>
+                            <div>
+                                تنوع كبير في التخصصات<br>
+                                (هندسية، صحية، علمية)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('taibah')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة جدة -->
+                <div class="university-card" data-contracts="21">
+                    <div class="university-header">
+                        <h3>جامعة جدة</h3>
+                        <span class="contracts-badge">21 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>21</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏢</span>
+                            <div>
+                                تخصصات متنوعة في:<br>
+                                التصميم، الحاسب، الأعمال
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('uj')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة حفر الباطن -->
+                <div class="university-card" data-contracts="29">
+                    <div class="university-header">
+                        <h3>جامعة حفر الباطن</h3>
+                        <span class="contracts-badge">29 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>22</strong> بكالوريوس<br>
+                                <strong>7</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🔄</span>
+                            <div>
+                                عقود متنوعة بين<br>
+                                جميع الإدارات
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('uhb')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة جازان -->
+                <div class="university-card" data-contracts="17">
+                    <div class="university-header">
+                        <h3>جامعة جازان</h3>
+                        <span class="contracts-badge">17 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>13</strong> بكالوريوس<br>
+                                <strong>3</strong> ماجستير<br>
+                                <strong>1</strong> دكتوراه
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📈</span>
+                            <div>
+                                معظم العقود في مراحل<br>
+                                40% - زيارة التحقق
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('jazanu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- الجامعة الإسلامية -->
+                <div class="university-card" data-contracts="3">
+                    <div class="university-header">
+                        <h3>الجامعة الإسلامية</h3>
+                        <span class="contracts-badge">3 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>3</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">⚠️</span>
+                            <div>
+                                جميع العقود تنتهي<br>
+                                في 03/2025
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('iu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الأميرة نورة -->
+                <div class="university-card" data-contracts="18">
+                    <div class="university-header">
+                        <h3>جامعة الأميرة نورة بنت عبد الرحمن</h3>
+                        <span class="contracts-badge">18 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>10</strong> بكالوريوس<br>
+                                <strong>7</strong> دبلوم<br>
+                                <strong>1</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">👥</span>
+                            <div>
+                                تخصصات نسائية متنوعة<br>
+                                (تقنية، صحة، أعمال)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('pnu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الأمير سطام -->
+                <div class="university-card" data-contracts="11">
+                    <div class="university-header">
+                        <h3>جامعة الأمير سطام بن عبد العزيز</h3>
+                        <span class="contracts-badge">11 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>6</strong> بكالوريوس<br>
+                                <strong>4</strong> ماجستير<br>
+                                <strong>1</strong> ماجستير (متقدم)
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏥</span>
+                            <div>
+                                تركيز على العلوم الصحية<br>
+                                والرياضيات
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('psau')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة المجمعة -->
+                <div class="university-card" data-contracts="7">
+                    <div class="university-header">
+                        <h3>جامعة المجمعة</h3>
+                        <span class="contracts-badge">7 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>7</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📚</span>
+                            <div>
+                                تنوع بين الهندسة والقانون<br>
+                                والإدارة والأدب
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('mu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الجوف -->
+                <div class="university-card" data-contracts="6">
+                    <div class="university-header">
+                        <h3>جامعة الجوف</h3>
+                        <span class="contracts-badge">6 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس<br>
+                                <strong>4</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">✅</span>
+                            <div>
+                                جميع العقود في مراحل متقدمة<br>
+                                40% - زيارة التحقق
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ju')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الطائف -->
+                <div class="university-card" data-contracts="22">
+                    <div class="university-header">
+                        <h3>جامعة الطائف</h3>
+                        <span class="contracts-badge">22 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>18</strong> بكالوريوس<br>
+                                <strong>4</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🔬</span>
+                            <div>
+                                تركيز على التخصصات العلمية<br>
+                                والصحية والشرعية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('tu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الباحة -->
+                <div class="university-card" data-contracts="11">
+                    <div class="university-header">
+                        <h3>جامعة الباحة</h3>
+                        <span class="contracts-badge">11 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>5</strong> بكالوريوس<br>
+                                <strong>6</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📊</span>
+                            <div>
+                                معظم العقود في المراحل الأولية<br>
+                                5% - اللقاء التعريفي
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('bu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة تبوك -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>جامعة تبوك</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏗️</span>
+                            <div>
+                                الإدارة الهندسية<br>
+                                الفقه
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ut')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة حائل -->
+                <div class="university-card" data-contracts="6">
+                    <div class="university-header">
+                        <h3>جامعة حائل</h3>
+                        <span class="contracts-badge">6 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>6</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📈</span>
+                            <div>
+                                معظم العقود في<br>
+                                40% - زيارة التحقق
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('uoh')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة نجران -->
+                <div class="university-card" data-contracts="6">
+                    <div class="university-header">
+                        <h3>جامعة نجران</h3>
+                        <span class="contracts-badge">6 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>6</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🔬</span>
+                            <div>
+                                تخصصات علمية وصحية<br>
+                                ولغوية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('nu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة بيشة -->
+                <div class="university-card" data-contracts="3">
+                    <div class="university-header">
+                        <h3>جامعة بيشة</h3>
+                        <span class="contracts-badge">3 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>3</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🧪</span>
+                            <div>
+                                الكيمياء الصناعية<br>
+                                علوم الأغذية<br>
+                                علوم المعلومات الجغرافية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ub')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة شقراء -->
+                <div class="university-card" data-contracts="10">
+                    <div class="university-header">
+                        <h3>جامعة شقراء</h3>
+                        <span class="contracts-badge">10 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>8</strong> بكالوريوس<br>
+                                <strong>2</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🆕</span>
+                            <div>
+                                معظم العقود جديدة<br>
+                                5%-30% إنجاز
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('su')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الأعمال والتكنولوجيا -->
+                <div class="university-card" data-contracts="3">
+                    <div class="university-header">
+                        <h3>جامعة الأعمال والتكنولوجيا</h3>
+                        <span class="contracts-badge">3 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>3</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏗️</span>
+                            <div>
+                                هندسة معمارية<br>
+                                هندسة ميكانيكية<br>
+                                إدارة التجزئة
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ubt')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة المعرفة -->
+                <div class="university-card" data-contracts="4">
+                    <div class="university-header">
+                        <h3>جامعة المعرفة</h3>
+                        <span class="contracts-badge">4 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>4</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">💻</span>
+                            <div>
+                                علوم الحاسب<br>
+                                نظم المعلومات<br>
+                                نظم المعلومات الصحية<br>
+                                تقنية التخدير
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('maarifa')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة عفت -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>جامعة عفت</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس<br>
+                                (تجديد اعتماد)
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏛️</span>
+                            <div>
+                                العلوم في العمارة<br>
+                                علوم الحاسب الآلي
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('effat')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الملك سعود بن عبد العزيز للعلوم الصحية -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>جامعة الملك سعود بن عبد العزيز للعلوم الصحية</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏥</span>
+                            <div>
+                                التغذية الإكلينيكية<br>
+                                دكتور صيدلة
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('ksau-hs')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الإمام محمد بن سعود الإسلامية -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>جامعة الإمام محمد بن سعود الإسلامية</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> ماجستير<br>
+                                <strong>1</strong> دكتوراه
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">☪️</span>
+                            <div>
+                                العقيدة والمذاهب المعاصرة<br>
+                                (ماجستير ودكتوراه)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('imamu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة أم القرى -->
+                <div class="university-card" data-contracts="11">
+                    <div class="university-header">
+                        <h3>جامعة أم القرى</h3>
+                        <span class="contracts-badge">11 عقد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>8</strong> ماجستير<br>
+                                <strong>3</strong> دكتوراه
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">☪️</span>
+                            <div>
+                                تخصصات شرعية وتربوية<br>
+                                ولغوية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('uqu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة اليمامة -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>جامعة اليمامة</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> ماجستير
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🔐</span>
+                            <div>
+                                الأمن السيبراني
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('yu')">عرض التفاصيل</button>
+                </div>
+
+                <!-- جامعة الملك خالد -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>جامعة الملك خالد</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">👶</span>
+                            <div>
+                                رياض الأطفال<br>
+                                (عقد قديم 2018)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('kku')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كليات الأصالة -->
+                <div class="university-card" data-contracts="4">
+                    <div class="university-header">
+                        <h3>كليات الأصالة</h3>
+                        <span class="contracts-badge">4 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>4</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏗️</span>
+                            <div>
+                                التصميم الداخلي<br>
+                                العمارة<br>
+                                المالية<br>
+                                الموارد البشرية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('asalah')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كليات بريدة الأهلية -->
+                <div class="university-card" data-contracts="4">
+                    <div class="university-header">
+                        <h3>كليات بريدة الأهلية</h3>
+                        <span class="contracts-badge">4 عقود</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>4</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">💻</span>
+                            <div>
+                                الأمن السيبراني<br>
+                                التمريض<br>
+                                العلوم الصيدلانية<br>
+                                الحقوق
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('buraydah')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كليات عنيزة -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>كليات عنيزة</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🎨</span>
+                            <div>
+                                التصميم الداخلي<br>
+                                علم النفس
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('unaizah')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية الأمير سلطان العسكرية -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>كلية الأمير سلطان العسكرية للعلوم الصحية</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🏥</span>
+                            <div>
+                                مساعد طبيب أسنان<br>
+                                تقنية الأجهزة الطبية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('psmc')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية جدة العالمية -->
+                <div class="university-card" data-contracts="2">
+                    <div class="university-header">
+                        <h3>كلية جدة العالمية</h3>
+                        <span class="contracts-badge">عقدان</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>2</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">💻</span>
+                            <div>
+                                تقنية المعلومات<br>
+                                التصميم الداخلي
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('jic')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية الخليج -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>كلية الخليج للعلوم الإدارية والإنسانية</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">💼</span>
+                            <div>
+                                إدارة الأعمال
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('gccs')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية الريان -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>كلية الريان الأهلية</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🩺</span>
+                            <div>
+                                الطب والجراحة
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('rayyan')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية الملك فهد الأمنية -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>كلية الملك فهد الأمنية</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🛡️</span>
+                            <div>
+                                العلوم في الدراسات الأمنية<br>
+                                (عقد قديم 2018)
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('kfsc')">عرض التفاصيل</button>
+                </div>
+
+                <!-- كلية سليمان الراجحي -->
+                <div class="university-card" data-contracts="1">
+                    <div class="university-header">
+                        <h3>جامعة سليمان الراجحي</h3>
+                        <span class="contracts-badge">عقد واحد</span>
+                    </div>
+                    <div class="university-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎓</span>
+                            <div>
+                                <strong>1</strong> بكالوريوس
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🔬</span>
+                            <div>
+                                المختبرات الطبية
+                            </div>
+                        </div>
+                    </div>
+                    <button class="details-btn" onclick="showUniversityDetails('sru')">عرض التفاصيل</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- تبويب التخصصات -->
+        <div id="majors" class="tab-content">
+            <h2>📚 التخصصات الأكاديمية</h2>
+            
+            <div class="majors-categories">
+                <div class="major-category">
+                    <div class="category-header" onclick="toggleCategory('engineering')">
+                        <h3>🏗️ التخصصات الهندسية وعلوم الحاسب</h3>
+                        <span class="contracts-badge">98 عقد</span>
+                    </div>
+                    <div id="engineering" class="category-content">
+                        <div class="major-item" onclick="showMajorDetails('cs')">
+                            <strong>علوم الحاسب</strong>
+                            <span class="badge">12 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('it')">
+                            <strong>تقنية المعلومات</strong>
+                            <span class="badge">10 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('cyber')">
+                            <strong>الأمن السيبراني</strong>
+                            <span class="badge">9 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('is')">
+                            <strong>نظم المعلومات</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('se')">
+                            <strong>هندسة البرمجيات</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('arch')">
+                            <strong>العمارة/الهندسة المعمارية</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('interior')">
+                            <strong>التصميم الداخلي</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('graphic')">
+                            <strong>التصميم الجرافيكي</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('mechanical')">
+                            <strong>الهندسة الميكانيكية</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('electrical')">
+                            <strong>الهندسة الكهربائية</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('ai')">
+                            <strong>الذكاء الاصطناعي</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('data-science')">
+                            <strong>علوم البيانات</strong>
+                            <span class="badge">عقدان</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('industrial')">
+                            <strong>الهندسة الصناعية</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('chemical')">
+                            <strong>الهندسة الكيميائية</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('aviation')">
+                            <strong>هندسة الطيران</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('marine')">
+                            <strong>الهندسة البحرية</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('renewable')">
+                            <strong>هندسة الطاقة المتجددة</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="major-category">
+                    <div class="category-header" onclick="toggleCategory('health')">
+                        <h3>🏥 التخصصات الصحية</h3>
+                        <span class="contracts-badge">87 عقد</span>
+                    </div>
+                    <div id="health" class="category-content">
+                        <div class="major-item" onclick="showMajorDetails('medicine')">
+                            <strong>الطب والجراحة</strong>
+                            <span class="badge">5 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('dentistry')">
+                            <strong>طب وجراحة الفم والأسنان</strong>
+                            <span class="badge">عقدان</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('pharmacy')">
+                            <strong>الصيدلة/دكتور صيدلة</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('nursing')">
+                            <strong>التمريض</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('pt')">
+                            <strong>العلاج الطبيعي</strong>
+                            <span class="badge">11 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('rt')">
+                            <strong>العلاج التنفسي</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('mls')">
+                            <strong>علوم المختبرات الإكلينيكية</strong>
+                            <span class="badge">9 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('radiology')">
+                            <strong>الأشعة التشخيصية</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('nutrition')">
+                            <strong>التغذية الإكلينيكية</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('public-health')">
+                            <strong>الصحة العامة</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('health-admin')">
+                            <strong>إدارة الخدمات الصحية</strong>
+                            <span class="badge">5 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('health-info')">
+                            <strong>نظم المعلومات الصحية</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('prosthetics')">
+                            <strong>الأطراف الصناعية</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('speech')">
+                            <strong>أمراض التخاطب والبلع</strong>
+                            <span class="badge">عقد واحد</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="major-category">
+                    <div class="category-header" onclick="toggleCategory('humanities')">
+                        <h3>🎭 العلوم الإنسانية والتربوية</h3>
+                        <span class="contracts-badge">157 عقد</span>
+                    </div>
+                    <div id="humanities" class="category-content">
+                        <div class="major-item" onclick="showMajorDetails('business')">
+                            <strong>إدارة الأعمال</strong>
+                            <span class="badge">24 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('accounting')">
+                            <strong>المحاسبة</strong>
+                            <span class="badge">11 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('marketing')">
+                            <strong>التسويق</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('finance')">
+                            <strong>التمويل/المالية</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('hr')">
+                            <strong>إدارة الموارد البشرية</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('education')">
+                            <strong>التربية (جميع التخصصات)</strong>
+                            <span class="badge">35 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('english')">
+                            <strong>اللغة الإنجليزية</strong>
+                            <span class="badge">12 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('psychology')">
+                            <strong>علم النفس</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('sociology')">
+                            <strong>علم الاجتماع</strong>
+                            <span class="badge">5 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('social-work')">
+                            <strong>الخدمة الاجتماعية</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('media')">
+                            <strong>الإعلام والاتصال</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('tourism')">
+                            <strong>السياحة والضيافة</strong>
+                            <span class="badge">5 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('sports')">
+                            <strong>علوم الرياضة والنشاط البدني</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('fashion')">
+                            <strong>تصميم الأزياء</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('arts')">
+                            <strong>الفنون</strong>
+                            <span class="badge">3 عقود</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="major-category">
+                    <div class="category-header" onclick="toggleCategory('islamic')">
+                        <h3>☪️ العلوم الإسلامية والعربية</h3>
+                        <span class="contracts-badge">58 عقد</span>
+                    </div>
+                    <div id="islamic" class="category-content">
+                        <div class="major-item" onclick="showMajorDetails('shariah')">
+                            <strong>الشريعة</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('fiqh')">
+                            <strong>الفقه وأصوله</strong>
+                            <span class="badge">12 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('quran')">
+                            <strong>التفسير وعلوم القرآن/القراءات</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('hadith')">
+                            <strong>الحديث وعلومه</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('aqeedah')">
+                            <strong>العقيدة والمذاهب المعاصرة</strong>
+                            <span class="badge">9 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('arabic')">
+                            <strong>اللغة العربية وآدابها</strong>
+                            <span class="badge">14 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('law')">
+                            <strong>القانون/الأنظمة</strong>
+                            <span class="badge">7 عقود</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="major-category">
+                    <div class="category-header" onclick="toggleCategory('science')">
+                        <h3>🔬 التخصصات العلمية</h3>
+                        <span class="contracts-badge">45 عقد</span>
+                    </div>
+                    <div id="science" class="category-content">
+                        <div class="major-item" onclick="showMajorDetails('mathematics')">
+                            <strong>الرياضيات</strong>
+                            <span class="badge">12 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('physics')">
+                            <strong>الفيزياء</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('chemistry')">
+                            <strong>الكيمياء</strong>
+                            <span class="badge">10 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('biology')">
+                            <strong>الأحياء</strong>
+                            <span class="badge">11 عقد</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('agriculture')">
+                            <strong>العلوم الزراعية</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('geology')">
+                            <strong>الجيولوجيا</strong>
+                            <span class="badge">4 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('environmental')">
+                            <strong>العلوم البيئية</strong>
+                            <span class="badge">6 عقود</span>
+                        </div>
+                        <div class="major-item" onclick="showMajorDetails('marine')">
+                            <strong>العلوم البحرية</strong>
+                            <span class="badge">8 عقود</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- تبويب التواريخ -->
+        <div id="dates" class="tab-content">
+            <h2>📅 البحث بالتواريخ</h2>
+            
+            <div class="date-search-section">
+                <div class="date-filter">
+                    <label>اختر تاريخ محدد:</label>
+                    <input type="date" id="specificDate" onchange="searchByDate()">
+                </div>
+                
+                <div class="date-filter">
+                    <label>أو اختر نطاق زمني:</label>
+                    <div class="date-range">
+                        <input type="date" id="startDate">
+                        <span>إلى</span>
+                        <input type="date" id="endDate">
+                        <button onclick="searchByDateRange()">بحث</button>
+                    </div>
+                </div>
+
+                <div class="quick-dates">
+                    <h3>تواريخ سريعة:</h3>
+                    <button onclick="showContractsByEndDate('2024-12-31')">تنتهي قبل نهاية 2024</button>
+                    <button onclick="showContractsByEndDate('2025-06-30')">تنتهي قبل نهاية H1 2025</button>
+                    <button onclick="showContractsByEndDate('2025-12-31')">تنتهي قبل نهاية 2025</button>
+                    <button onclick="showContractsByEndDate('2026-12-31')">تنتهي في 2026</button>
+                </div>
+            </div>
+
+            <div id="dateResults" class="date-results">
+                <p class="info-text">اختر تاريخاً أو نطاقاً زمنياً لعرض العقود</p>
+            </div>
+        </div>
+
+        <!-- تبويب الإدارات -->
+        <div id="departments" class="tab-content">
+            <h2>🏢 توزيع العقود على الإدارات المختصة</h2>
+            
+            <div class="departments-grid">
+                <div class="department-card" onclick="showDepartmentDetails('humanities-edu')">
+                    <div class="dept-icon">🎓</div>
+                    <h3>إدارة برامج العلوم الإنسانية والتربوية</h3>
+                    <div class="dept-stats">
+                        <span class="contracts-count">157 عقد</span>
+                        <span class="percentage">35.3%</span>
+                    </div>
+                    <div class="dept-breakdown">
+                        <div>• 89 بكالوريوس</div>
+                        <div>• 61 ماجستير</div>
+                        <div>• 7 دبلوم</div>
+                    </div>
+                </div>
+
+                <div class="department-card" onclick="showDepartmentDetails('engineering-cs')">
+                    <div class="dept-icon">💻</div>
+                    <h3>إدارة برامج العلوم الهندسية وعلوم الحاسب</h3>
+                    <div class="dept-stats">
+                        <span class="contracts-count">98 عقد</span>
+                        <span class="percentage">22.0%</span>
+                    </div>
+                    <div class="dept-breakdown">
+                        <div>• 58 بكالوريوس</div>
+                        <div>• 37 ماجستير</div>
+                        <div>• 3 دكتوراه</div>
+                    </div>
+                </div>
+
+                <div class="department-card" onclick="showDepartmentDetails('health')">
+                    <div class="dept-icon">🏥</div>
+                    <h3>إدارة برامج العلوم الصحية</h3>
+                    <div class="dept-stats">
+                        <span class="contracts-count">87 عقد</span>
+                        <span class="percentage">19.6%</span>
+                    </div>
+                    <div class="dept-breakdown">
+                        <div>• 54 بكالوريوس</div>
+                        <div>• 33 ماجستير</div>
+                    </div>
+                </div>
+
+                <div class="department-card" onclick="showDepartmentDetails('islamic-arabic')">
+                    <div class="dept-icon">☪️</div>
+                    <h3>إدارة برامج العلوم الإسلامية والعربية</h3>
+                    <div class="dept-stats">
+                        <span class="contracts-count">58 عقد</span>
+                        <span class="percentage">13.0%</span>
+                    </div>
+                    <div class="dept-breakdown">
+                        <div>• 15 بكالوريوس</div>
+                        <div>• 30 ماجستير</div>
+                        <div>• 12 دكتوراه</div>
+                        <div>• 1 دبلوم</div>
+                    </div>
+                </div>
+
+                <div class="department-card" onclick="showDepartmentDetails('scientific')">
+                    <div class="dept-icon">🔬</div>
+                    <h3>إدارة برامج التخصصات العلمية</h3>
+                    <div class="dept-stats">
+                        <span class="contracts-count">45 عقد</span>
+                        <span class="percentage">10.1%</span>
+                    </div>
+                    <div class="dept-breakdown">
+                        <div>• 27 بكالوريوس</div>
+                        <div>• 14 ماجستير</div>
+                        <div>• 4 دكتوراه</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="departmentChart"></canvas>
+            </div>
+        </div>
+
+        <!-- تبويب جميع العقود -->
+        <div id="all-contracts" class="tab-content">
+            <h2>📑 جميع العقود (445)</h2>
+            
+            <div class="contracts-filter-section">
+                <input type="text" id="contractsSearch" placeholder="🔍 ابحث في العقود..." onkeyup="filterContracts()">
+                
+                <select id="contractsDegree" onchange="filterContracts()">
+                    <option value="">جميع الدرجات العلمية</option>
+                    <option value="بكالوريوس">بكالوريوس</option>
+                    <option value="ماجستير">ماجستير</option>
+                    <option value="دكتوراه">دكتوراه</option>
+                    <option value="دبلوم">دبلوم</option>
+                </select>
+
+                <select id="contractsStatus" onchange="filterContracts()">
+                    <option value="">جميع الحالات</option>
+                    <option value="0%">0% - بدون إنجاز</option>
+                    <option value="5%">5% - اللقاء التعريفي</option>
+                    <option value="30%">30% - دراسة الوثائق</option>
+                    <option value="40%">40% - زيارة التحقق</option>
+                    <option value="90%">90% - زيارة فريق المراجعة</option>
+                </select>
+
+                <select id="contractsDept" onchange="filterContracts()">
+                    <option value="">جميع الإدارات</option>
+                    <option value="إدارة برامج العلوم الإنسانية والتربوية">العلوم الإنسانية والتربوية</option>
+                    <option value="إدارة برامج العلوم الهندسية وعلوم الحاسب">العلوم الهندسية وعلوم الحاسب</option>
+                    <option value="إدارة برامج العلوم الصحية">العلوم الصحية</option>
+                    <option value="إدارة برامج العلوم الإسلامية والعربية">العلوم الإسلامية والعربية</option>
+                    <option value="إدارة برامج التخصصات العلمية">التخصصات العلمية</option>
+                </select>
+
+                <button onclick="exportToExcel()">📥 تصدير Excel</button>
+                <button onclick="exportToPDF()">📄 تصدير PDF</button>
+            </div>
+
+            <div class="contracts-table-container">
+                <table id="allContractsTable" class="contracts-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>اسم البرنامج</th>
+                            <th>الجامعة/الكلية</th>
+                            <th>الدرجة العلمية</th>
+                            <th>الإدارة المختصة</th>
+                            <th>نسبة الإنجاز</th>
+                            <th>بداية سريان العقد</th>
+                            <th>انتهاء سريان العقد</th>
+                            <th>حالة التسليم</th>
+                            <th>تفاصيل</th>
+                        </tr>
+                    </thead>
+                    <tbody id="contractsTableBody">
+                        <!-- سيتم ملء البيانات عبر JavaScript -->

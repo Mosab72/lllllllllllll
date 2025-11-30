@@ -1,0 +1,1037 @@
+/* ========================================
+   نظام تحليل العقود الأكاديمية - ملف الأنماط
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    direction: rtl;
+    padding: 20px;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+/* ========================================
+   رأس الصفحة
+   ======================================== */
+.dashboard-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.header-stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.2);
+    padding: 20px 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    min-width: 150px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* ========================================
+   علامات التبويب الرئيسية
+   ======================================== */
+.main-tabs {
+    display: flex;
+    background: #f8f9fa;
+    border-bottom: 3px solid #667eea;
+    overflow-x: auto;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 20px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s;
+    min-width: 150px;
+}
+
+.tab-btn:hover {
+    background: rgba(102, 126, 234, 0.1);
+    color: #667eea;
+}
+
+.tab-btn.active {
+    background: #667eea;
+    color: white;
+    box-shadow: 0 -2px 10px rgba(102, 126, 234, 0.3);
+}
+
+/* ========================================
+   محتوى التبويبات
+   ======================================== */
+.tab-content {
+    display: none;
+    padding: 40px;
+    animation: fadeIn 0.5s;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tab-content h2 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #667eea;
+}
+
+/* ========================================
+   بطاقات الأقسام
+   ======================================== */
+.section-card {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.section-card h3 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.count-badge {
+    display: inline-block;
+    background: #667eea;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.info-text {
+    color: #666;
+    font-size: 1.1em;
+    margin: 15px 0;
+    padding: 15px;
+    background: rgba(102, 126, 234, 0.1);
+    border-radius: 10px;
+}
+
+/* ========================================
+   عناصر العقود
+   ======================================== */
+.contract-list {
+    display: grid;
+    gap: 15px;
+}
+
+.contract-item {
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.contract-item:hover {
+    transform: translateX(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.contract-item.expired {
+    background: #fee;
+    border-color: #e53e3e;
+}
+
+.contract-item.warning {
+    background: #fff4e6;
+    border-color: #ff9800;
+}
+
+.contract-item.caution {
+    background: #fffbeb;
+    border-color: #f59e0b;
+}
+
+.contract-item.safe {
+    background: #f0fdf4;
+    border-color: #10b981;
+}
+
+.contract-item strong {
+    color: #333;
+    font-size: 1.1em;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   بطاقات الجامعات
+   ======================================== */
+.filter-section {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filter-section input,
+.filter-section select {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1em;
+    min-width: 250px;
+}
+
+.filter-section input:focus,
+.filter-section select:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.universities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.university-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.university-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    border-color: #667eea;
+}
+
+.university-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 20px;
+}
+
+.university-header h3 {
+    color: #333;
+    font-size: 1.3em;
+    flex: 1;
+}
+
+.contracts-badge {
+    background: #667eea;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.university-stats {
+    display: grid;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.stat-icon {
+    font-size: 2em;
+}
+
+.stat-item div {
+    font-size: 0.9em;
+    color: #666;
+    line-height: 1.6;
+}
+
+.stat-item strong {
+    color: #667eea;
+    font-size: 1.1em;
+}
+
+.details-btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.details-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* ========================================
+   التخصصات
+   ======================================== */
+.majors-categories {
+    display: grid;
+    gap: 20px;
+}
+
+.major-category {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.category-header:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.category-header h3 {
+    font-size: 1.4em;
+    margin: 0;
+}
+
+.category-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+.category-content.active {
+    max-height: 2000px;
+}
+
+.major-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.major-item:hover {
+    background: #f8f9fa;
+    padding-right: 35px;
+}
+
+.major-item:last-child {
+    border-bottom: none;
+}
+
+.major-item strong {
+    color: #333;
+    font-size: 1.1em;
+}
+
+.badge {
+    background: #667eea;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 15px;
+    font-size: 0.9em;
+}
+
+/* ========================================
+   البحث بالتواريخ
+   ======================================== */
+.date-search-section {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.date-filter {
+    margin-bottom: 25px;
+}
+
+.date-filter label {
+    display: block;
+    color: #333;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.date-filter input[type="date"] {
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1em;
+    width: 100%;
+    max-width: 300px;
+}
+
+.date-range {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.date-range input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.date-range button {
+    padding: 12px 30px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.date-range button:hover {
+    background: #764ba2;
+    transform: scale(1.05);
+}
+
+.quick-dates {
+    margin-top: 20px;
+}
+
+.quick-dates h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.quick-dates button {
+    margin: 5px;
+    padding: 10px 20px;
+    background: white;
+    border: 2px solid #667eea;
+    color: #667eea;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.quick-dates button:hover {
+    background: #667eea;
+    color: white;
+    transform: scale(1.05);
+}
+
+.date-results {
+    min-height: 300px;
+}
+
+/* ========================================
+   بطاقات الإدارات
+   ======================================== */
+.departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.department-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 3px solid transparent;
+}
+
+.department-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+    border-color: #667eea;
+}
+
+.dept-icon {
+    font-size: 4em;
+    margin-bottom: 20px;
+}
+
+.department-card h3 {
+    color: #333;
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    min-height: 60px;
+}
+
+.dept-stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.contracts-count {
+    font-size: 2em;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.percentage {
+    font-size: 1.5em;
+    color: #764ba2;
+    font-weight: bold;
+}
+
+.dept-breakdown {
+    text-align: right;
+    color: #666;
+    line-height: 2;
+}
+
+/* ========================================
+   جدول جميع العقود
+   ======================================== */
+.contracts-filter-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.contracts-filter-section input,
+.contracts-filter-section select {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1em;
+    min-width: 200px;
+}
+
+.contracts-filter-section button {
+    padding: 12px 25px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contracts-filter-section button:hover {
+    background: #764ba2;
+    transform: scale(1.05);
+}
+
+.contracts-table-container {
+    overflow-x: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.contracts-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.contracts-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.contracts-table th {
+    padding: 15px;
+    text-align: right;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.contracts-table td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: right;
+}
+
+.contracts-table tbody tr {
+    transition: all 0.3s;
+}
+
+.contracts-table tbody tr:hover {
+    background: #f8f9fa;
+}
+
+.contracts-table tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.contracts-table tbody tr:nth-child(even):hover {
+    background: #f0f0f0;
+}
+
+/* ========================================
+   الرسوم البيانية
+   ======================================== */
+.chart-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-top: 30px;
+}
+
+/* ========================================
+   أزرار الإجراءات
+   ======================================== */
+.action-btn {
+    padding: 8px 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: all 0.3s;
+}
+
+.action-btn:hover {
+    background: #764ba2;
+    transform: scale(1.05);
+}
+
+/* ========================================
+   الوسائط المتعددة
+   ======================================== */
+@media (max-width: 1024px) {
+    .universities-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+    
+    .departments-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-header h1 {
+        font-size: 1.8em;
+    }
+    
+    .header-stats {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .main-tabs {
+        flex-direction: column;
+    }
+    
+    .tab-content {
+        padding: 20px;
+    }
+    
+    .filter-section,
+    .contracts-filter-section {
+        flex-direction: column;
+    }
+    
+    .filter-section input,
+    .filter-section select,
+    .contracts-filter-section input,
+    .contracts-filter-section select {
+        width: 100%;
+    }
+    
+    .universities-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .date-range {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .quick-dates button {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* ========================================
+   حالات التحميل
+   ======================================== */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #667eea;
+    font-size: 1.2em;
+}
+
+.loading::after {
+    content: "...";
+    animation: dots 1.5s infinite;
+}
+
+@keyframes dots {
+    0%, 20% { content: "."; }
+    40% { content: ".."; }
+    60%, 100% { content: "..."; }
+}
+
+/* ========================================
+   رسائل الخطأ
+   ======================================== */
+.error-message {
+    background: #fee;
+    color: #c00;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-right: 5px solid #c00;
+    margin: 20px 0;
+}
+
+.success-message {
+    background: #efe;
+    color: #060;
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-right: 5px solid #060;
+    margin: 20px 0;
+}
+
+/* ========================================
+   المودال (النافذة المنبثقة)
+   ======================================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+    margin: 5% auto;
+    padding: 40px;
+    width: 90%;
+    max-width: 900px;
+    max-height: 80vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    animation: slideDown 0.3s;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-modal {
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    font-size: 2em;
+    cursor: pointer;
+    color: #999;
+    transition: all 0.3s;
+}
+
+.close-modal:hover {
+    color: #667eea;
+    transform: rotate(90deg);
+}
+
+/* ========================================
+   تحسينات الطباعة
+   ======================================== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    
+    .main-tabs,
+    .filter-section,
+    .contracts-filter-section,
+    .details-btn,
+    .action-btn {
+        display: none !important;
+    }
+    
+    .tab-content {
+        display: block !important;
+        page-break-after: always;
+    }
+    
+    .contract-item,
+    .university-card,
+    .department-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+
+/* ========================================
+   شريط التمرير المخصص
+   ======================================== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #764ba2;
+}
+
+/* ========================================
+   التفاصيل القابلة للتوسيع
+   ======================================== */
+.expandable {
+    cursor: pointer;
+    position: relative;
+    padding-right: 25px;
+}
+
+.expandable::before {
+    content: "▼";
+    position: absolute;
+    right: 0;
+    transition: transform 0.3s;
+}
+
+.expandable.expanded::before {
+    transform: rotate(180deg);
+}
+
+.expandable-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+    padding: 0 20px;
+}
+
+.expandable-content.show {
+    max-height: 1000px;
+    padding: 20px;
+}
+
+/* ========================================
+   الحالات الملونة
+   ======================================== */
+.status-0 {
+    background: #fef2f2;
+    color: #991b1b;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.status-5 {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.status-30 {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.status-40 {
+    background: #dcfce7;
+    color: #166534;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.status-90 {
+    background: #d1fae5;
+    color: #065f46;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ========================================
+   التأثيرات الحركية
+   ======================================== */
+.fade-in {
+    animation: fadeIn 0.5s;
+}
+
+.slide-in {
+    animation: slideIn 0.5s;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* ========================================
+   أنماط إضافية للتحسين
+   ======================================== */
+.highlight {
+    background: linear-gradient(120deg, #fef08a 0%, #fbbf24 100%);
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: help;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -75px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    width: 150px;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* نهاية الملف */
